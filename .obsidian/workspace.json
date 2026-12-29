@@ -1,0 +1,231 @@
+{
+  "main": {
+    "id": "a3e32b040f72d3b1",
+    "type": "split",
+    "children": [
+      {
+        "id": "2131db790bb5d966",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e3d82bdb7be250d1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "README.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "dd7388be53a03a59",
+    "type": "split",
+    "children": [
+      {
+        "id": "cb8a0ed79db4f4f9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a703e39e35dabd85",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Trình duyệt tệp"
+            }
+          },
+          {
+            "id": "7d83faf77f0c0841",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "byRelevance"
+              },
+              "icon": "lucide-search",
+              "title": "Tìm kiếm"
+            }
+          },
+          {
+            "id": "8bbc485ea2828f5e",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Đánh dấu"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "5b15948540967018",
+    "type": "split",
+    "children": [
+      {
+        "id": "08712b1875471424",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f62a433ca0b19639",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Liên kết đến"
+            }
+          },
+          {
+            "id": "9deef5e944a9b4b4",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Liên kết đi ra"
+            }
+          },
+          {
+            "id": "a5ad43469a42b583",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Thẻ"
+            }
+          },
+          {
+            "id": "86c3983bc7616c11",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Tất cả thuộc tính"
+            }
+          },
+          {
+            "id": "f515210f8c67092a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Đề cương"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Mở bộ chuyển đổi nhanh": false,
+      "graph:Mở xem biểu đồ": false,
+      "canvas:Tạo bảng mới": false,
+      "daily-notes:Mở ghi chú hôm nay": false,
+      "templates:Chèn mẫu": false,
+      "command-palette:Mở khay lệnh": false,
+      "bases:Tạo cơ sở mới": false
+    }
+  },
+  "active": "e3d82bdb7be250d1",
+  "lastOpenFiles": [
+    "README.md",
+    "Cheatsheets/Active Directory Enumeration & Attacks - cheatsheet.pdf",
+    "Cheatsheets/Không được xác nhận 524049.crdownload",
+    "Cheatsheets/Attacking Common Applications - cheatsheet.pdf",
+    "Cheatsheets/Không được xác nhận 238666.crdownload",
+    "Cheatsheets/Attacking Common Services - cheatsheet.pdf",
+    "Cheatsheets/Không được xác nhận 712045.crdownload",
+    "Cheatsheets/Attacking Web Applications with Ffuf - cheatsheet.pdf",
+    "Cheatsheets/Không được xác nhận 320743.crdownload",
+    "Cheatsheets/Command Injections - cheatsheet.pdf",
+    "Cheatsheets/Không được xác nhận 162745.crdownload",
+    "Lateral Movement/Lateral Movement.md",
+    "Lateral Movement/Windows Lateral Movement/Windows Lateral Movement.md",
+    "Lateral Movement/Pivoting/Pivoting.md",
+    "Lateral Movement/Linux Lateral Movement/Linux Lateral Movement.md",
+    "Lateral Movement/Active Directory Lateral Movement/Active Directory Lateral Movement.md",
+    "Pre-Exploitation/Pre-Exploitation.md",
+    "Pre-Exploitation/Tools/Tools.md",
+    "Cheatsheets/Cheatsheets.md",
+    "Netexec/NetExec.md",
+    "Post-Exploitation/Linux Post-Exploitation/Linux Post-Exploitation.md",
+    "Post-Exploitation/Post-Exploitation.md",
+    "Post-Exploitation/Windows Post-Exploitation/Windows Post-Exploitation.md",
+    "Exploitation/Exploitation.md",
+    "Pre-Exploitation/Shells/Shells.md",
+    "Tools.md",
+    "Pasted image 20261230012011.png",
+    "Images/Mục lục.png",
+    "Information Gathering/Information Gathering.md",
+    "Information Gathering/Active Directory Enumeration/Active Directory Enumeration.md",
+    "Information Gathering/Application Enumeration/Application Enumeration.md",
+    "Information Gathering/Service Enumeration/Service Enumeration.md",
+    "Information Gathering/Web Enumeration/Web Enumeration.md",
+    "Exploitation/Web Exploitation/Web Exploitation.md",
+    "Exploitation/Service Exploitation/Service Exploitation.md",
+    "Exploitation/Binary Exploitation/Binary Exploitation.md",
+    "Exploitation/Application Exploitation/Application Exploitation.md"
+  ]
+}
