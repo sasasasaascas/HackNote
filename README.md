@@ -11,8 +11,6 @@ Note của tôi để thi đỗ các chứng chỉ và có lẽ cũng là cho s�
 - Phần Pentest của CJCA
 - Có thể sau này nếu đủ tiền: mở rộng thêm CWEE(nói sâu hơn về Web), CAPE(nói sâu hơn về AD), COAE(nói sâu về AI) và CWPE(Pentest Wi-fi)
 
-# [[Exploitation]]
-
 
 # [[Information Gathering]]
 
@@ -20,10 +18,24 @@ Note của tôi để thi đỗ các chứng chỉ và có lẽ cũng là cho s�
 # [[Pre-Exploitation]]
 
 
-# [[Lateral Movement]]
+
+
+# [[Exploitation]]
+
+
+
+
+
+
+
+
+
 
 
 # [[Post-Exploitation]]
+
+
+# [[Lateral Movement]]
 
 
 # [[NetExec]]
