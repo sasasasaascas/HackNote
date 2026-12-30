@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "Post-Exploitation/Fully Interactive TTY.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "Fully Interactive TTY"
             }
           }
         ],
@@ -208,14 +208,22 @@
   },
   "active": "4a21d706e01ef54d",
   "lastOpenFiles": [
+    "Post-Exploitation/Post-Exploitation.md",
+    "Post-Exploitation/Fully Interactive TTY.md",
     "Pre-Exploitation/Pre-Exploitation.md",
     "README.md",
-    "Pre-Exploitation/Shells/Bind Shell.md",
+    "Write-up/Write-up.md",
+    "Pre-Exploitation/Password Wordlist generation.md",
+    "Pre-Exploitation/Shells/Web shell.md",
     "Pre-Exploitation/Shells/Shells.md",
+    "Pre-Exploitation/Shells/Reverse shell.md",
+    "Pre-Exploitation/Shells/CMD vs Powershell.md",
+    "Pre-Exploitation/Shells/Bind Shell.md",
+    "Post-Exploitation/Linux Post-Exploitation/Linux Post-Exploitation.md",
+    "Write-up",
     "Lateral Movement/Lateral Movement.md",
     "Netexec/NetExec.md",
     "Pre-Exploitation/Tools/Tools for Pre-Exploitation.md",
-    "Pre-Exploitation/Password Wordlist generation.md",
     "Cheatsheets/Using the Metasploit Framework - cheatsheet.pdf",
     "Pre-Exploitation/Tools/Metasploit Framework/Searching module.md",
     "Pre-Exploitation/Tools/Metasploit Framework/Metasploit Framework.md",
@@ -224,17 +232,11 @@
     "Pre-Exploitation/Tools/Msfvenom/Evasion.md",
     "Pre-Exploitation/Tools/Searchsploit.md",
     "Pre-Exploitation/Tools/Metasploit Framework/Using module.md",
-    "Pre-Exploitation/Shells/CMD vs Powershell.md",
     "Pre-Exploitation/Shells/Escape shell jail.md",
-    "Pre-Exploitation/Shells/Reverse shell.md",
-    "Pre-Exploitation/Shells/Web shell.md",
     "Images/Mục lục.png",
     "Exploitation/Exploitation.md",
     "Information Gathering/Active Directory Enumeration/Active Directory Enumeration.md",
     "Information Gathering/Web Enumeration/FTP.md",
-    "Pre-Exploitation/Tools/Metasploit Framework/Databases.md",
-    "Pre-Exploitation/Tools/Metasploit Framework/Meterpreter.md",
-    "Pre-Exploitation/Tools/Metasploit Framework/Payloads & Encoders.md",
     "Pre-Exploitation/Tools/Msfvenom",
     "Pre-Exploitation/Tools/Metasploit Framework",
     "Cheatsheets/Active Directory Enumeration & Attacks - cheatsheet.pdf",
@@ -243,7 +245,6 @@
     "Cheatsheets/Không được xác nhận 238666.crdownload",
     "Cheatsheets/Attacking Common Services - cheatsheet.pdf",
     "Cheatsheets/Không được xác nhận 712045.crdownload",
-    "Cheatsheets/Attacking Web Applications with Ffuf - cheatsheet.pdf",
     "Pasted image 20261230012011.png"
   ]
 }
