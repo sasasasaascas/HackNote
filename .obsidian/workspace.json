@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "Write-up/SQL injection Fundamentals - Skills Assetments.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,28 +21,10 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "README"
-            }
-          },
-          {
-            "id": "4a21d706e01ef54d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Post-Exploitation/Fully Interactive TTY.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Fully Interactive TTY"
+              "title": "SQL injection Fundamentals - Skills Assetments"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -206,45 +188,52 @@
       "bases:Tạo cơ sở mới": false
     }
   },
-  "active": "4a21d706e01ef54d",
+  "active": "475b79cab870c836",
   "lastOpenFiles": [
+    "Cheatsheets/SQL Injection Fundamentals - cheatsheet.pdf",
+    "Write-up/SQL injection Fundamentals - Skills Assetments.md",
+    "Images/Pasted image 20270101010517.png",
+    "Images/Pasted image 20270101010414.png",
+    "Images/Pasted image 20270101010004.png",
+    "Images/Pasted image 20270101005428.png",
+    "Images/Pasted image 20270101005002.png",
+    "Images/Pasted image 20270101004732.png",
+    "Images/Pasted image 20270101004410.png",
+    "Images/Pasted image 20270101003958.png",
+    "Images/Pasted image 20270101003803.png",
+    "Images/Pasted image 20270101003730.png",
+    "Cheatsheets/Không được xác nhận 266803.crdownload",
+    "Cheatsheets/Command Injections - cheatsheet.pdf",
+    "Cheatsheets/Cross-Site Scripting (XSS) - cheatsheet.pdf",
+    "Cheatsheets/File Inclusion - cheatsheet.pdf",
+    "Cheatsheets/File Upload Attacks - cheatsheet.pdf",
+    "Cheatsheets/Footprinting - cheatsheet.pdf",
+    "Cheatsheets/Getting Started - cheatsheet.pdf",
+    "Cheatsheets/Information Gathering - Web Edition - cheatsheet.pdf",
+    "Cheatsheets/Linux Privilege Escalation - cheatsheet.pdf",
+    "README.md",
+    "Cheatsheets/Cheatsheets.md",
+    "Write-up/Write-up.md",
     "Post-Exploitation/Post-Exploitation.md",
     "Post-Exploitation/Fully Interactive TTY.md",
-    "Pre-Exploitation/Pre-Exploitation.md",
-    "README.md",
-    "Write-up/Write-up.md",
-    "Pre-Exploitation/Password Wordlist generation.md",
+    "Post-Exploitation/Windows Post-Exploitation/Windows Post-Exploitation.md",
+    "Lateral Movement/Lateral Movement.md",
+    "Pre-Exploitation/Tools/Msfvenom/Msfvenom.md",
+    "Pre-Exploitation/Tools/Msfvenom/Evasion.md",
+    "Pre-Exploitation/Tools/Msfvenom/Common Payload.md",
     "Pre-Exploitation/Shells/Web shell.md",
     "Pre-Exploitation/Shells/Shells.md",
     "Pre-Exploitation/Shells/Reverse shell.md",
+    "Pre-Exploitation/Shells/Escape shell jail.md",
     "Pre-Exploitation/Shells/CMD vs Powershell.md",
     "Pre-Exploitation/Shells/Bind Shell.md",
-    "Post-Exploitation/Linux Post-Exploitation/Linux Post-Exploitation.md",
-    "Write-up",
-    "Lateral Movement/Lateral Movement.md",
-    "Netexec/NetExec.md",
-    "Pre-Exploitation/Tools/Tools for Pre-Exploitation.md",
-    "Cheatsheets/Using the Metasploit Framework - cheatsheet.pdf",
-    "Pre-Exploitation/Tools/Metasploit Framework/Searching module.md",
-    "Pre-Exploitation/Tools/Metasploit Framework/Metasploit Framework.md",
-    "Pre-Exploitation/Tools/Msfvenom/Msfvenom.md",
-    "Pre-Exploitation/Tools/Msfvenom/Common Payload.md",
-    "Pre-Exploitation/Tools/Msfvenom/Evasion.md",
     "Pre-Exploitation/Tools/Searchsploit.md",
+    "Pre-Exploitation/Tools/Metasploit Framework/Searching module.md",
+    "Pre-Exploitation/Tools/Metasploit Framework/Session & Jobs.md",
     "Pre-Exploitation/Tools/Metasploit Framework/Using module.md",
-    "Pre-Exploitation/Shells/Escape shell jail.md",
-    "Images/Mục lục.png",
-    "Exploitation/Exploitation.md",
-    "Information Gathering/Active Directory Enumeration/Active Directory Enumeration.md",
-    "Information Gathering/Web Enumeration/FTP.md",
-    "Pre-Exploitation/Tools/Msfvenom",
-    "Pre-Exploitation/Tools/Metasploit Framework",
-    "Cheatsheets/Active Directory Enumeration & Attacks - cheatsheet.pdf",
-    "Cheatsheets/Không được xác nhận 524049.crdownload",
-    "Cheatsheets/Attacking Common Applications - cheatsheet.pdf",
-    "Cheatsheets/Không được xác nhận 238666.crdownload",
-    "Cheatsheets/Attacking Common Services - cheatsheet.pdf",
-    "Cheatsheets/Không được xác nhận 712045.crdownload",
-    "Pasted image 20261230012011.png"
+    "Pre-Exploitation/Tools/Metasploit Framework/Meterpreter.md",
+    "Pre-Exploitation/Tools/Metasploit Framework/Metasploit Framework.md",
+    "Pre-Exploitation/Tools/Metasploit Framework/Databases.md",
+    "Pre-Exploitation/Pre-Exploitation.md"
   ]
 }
