@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Write-up/SQL injection Fundamentals - Skills Assetments.md",
+                "file": "Pre-Exploitation/Shells/Reverse shell.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "SQL injection Fundamentals - Skills Assetments"
+              "title": "Reverse shell"
             }
           }
         ]
@@ -86,7 +86,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 220.75661087036133
   },
   "right": {
     "id": "5b15948540967018",
@@ -190,8 +190,37 @@
   },
   "active": "475b79cab870c836",
   "lastOpenFiles": [
-    "Cheatsheets/SQL Injection Fundamentals - cheatsheet.pdf",
+    "Pre-Exploitation/Shells/Shells.md",
+    "Pre-Exploitation/Shells/Web shell.md",
+    "Pre-Exploitation/Shells/Escape shell jail.md",
+    "Pre-Exploitation/Shells/Reverse shell.md",
+    "Pre-Exploitation/Shells/CMD vs Powershell.md",
+    "Pre-Exploitation/Shells/Bind Shell.md",
+    "Pre-Exploitation/Tools/Metasploit Framework/Databases.md",
+    "Pre-Exploitation/Tools/Metasploit Framework/Payloads & Encoders.md",
+    "Pre-Exploitation/Tools/Msfvenom/Common Payload.md",
+    "Pre-Exploitation/Tools/Msfvenom/Evasion.md",
+    "Pre-Exploitation/Tools/Msfvenom/Msfvenom.md",
+    "Cheatsheets/Shells & Payloads - cheatsheet.pdf",
+    "Images/Pasted image 20270101234850.png",
+    "Images/Pasted image 20270101234534.png",
+    "README.md",
     "Write-up/SQL injection Fundamentals - Skills Assetments.md",
+    "Information Gathering/Service Enumeration/FTP.md",
+    "Information Gathering/Web Enumeration/Web Enumeration.md",
+    "Information Gathering/Service Enumeration/Service Enumeration.md",
+    "Cheatsheets/Session 03 - Part 3 - Multipath and Fading (v16 EN).pdf",
+    "Cheatsheets/Không được xác nhận 838541.crdownload",
+    "Pre-Exploitation/Pre-Exploitation.md",
+    "Cheatsheets/Cheatsheets.md",
+    "Post-Exploitation/Linux Post-Exploitation/Linux Post-Exploitation.md",
+    "Post-Exploitation/Windows Post-Exploitation/Windows Post-Exploitation.md",
+    "Post-Exploitation/Fully Interactive TTY.md",
+    "Post-Exploitation/Post-Exploitation.md",
+    "Exploitation/Exploitation.md",
+    "Exploitation/Web Exploitation/Web Exploitation.md",
+    "Images/Mục lục.png",
+    "Cheatsheets/SQL Injection Fundamentals - cheatsheet.pdf",
     "Images/Pasted image 20270101010517.png",
     "Images/Pasted image 20270101010414.png",
     "Images/Pasted image 20270101010004.png",
@@ -199,41 +228,13 @@
     "Images/Pasted image 20270101005002.png",
     "Images/Pasted image 20270101004732.png",
     "Images/Pasted image 20270101004410.png",
-    "Images/Pasted image 20270101003958.png",
-    "Images/Pasted image 20270101003803.png",
-    "Images/Pasted image 20270101003730.png",
     "Cheatsheets/Không được xác nhận 266803.crdownload",
     "Cheatsheets/Command Injections - cheatsheet.pdf",
     "Cheatsheets/Cross-Site Scripting (XSS) - cheatsheet.pdf",
     "Cheatsheets/File Inclusion - cheatsheet.pdf",
     "Cheatsheets/File Upload Attacks - cheatsheet.pdf",
     "Cheatsheets/Footprinting - cheatsheet.pdf",
-    "Cheatsheets/Getting Started - cheatsheet.pdf",
-    "Cheatsheets/Information Gathering - Web Edition - cheatsheet.pdf",
-    "Cheatsheets/Linux Privilege Escalation - cheatsheet.pdf",
-    "README.md",
-    "Cheatsheets/Cheatsheets.md",
     "Write-up/Write-up.md",
-    "Post-Exploitation/Post-Exploitation.md",
-    "Post-Exploitation/Fully Interactive TTY.md",
-    "Post-Exploitation/Windows Post-Exploitation/Windows Post-Exploitation.md",
-    "Lateral Movement/Lateral Movement.md",
-    "Pre-Exploitation/Tools/Msfvenom/Msfvenom.md",
-    "Pre-Exploitation/Tools/Msfvenom/Evasion.md",
-    "Pre-Exploitation/Tools/Msfvenom/Common Payload.md",
-    "Pre-Exploitation/Shells/Web shell.md",
-    "Pre-Exploitation/Shells/Shells.md",
-    "Pre-Exploitation/Shells/Reverse shell.md",
-    "Pre-Exploitation/Shells/Escape shell jail.md",
-    "Pre-Exploitation/Shells/CMD vs Powershell.md",
-    "Pre-Exploitation/Shells/Bind Shell.md",
-    "Pre-Exploitation/Tools/Searchsploit.md",
-    "Pre-Exploitation/Tools/Metasploit Framework/Searching module.md",
-    "Pre-Exploitation/Tools/Metasploit Framework/Session & Jobs.md",
-    "Pre-Exploitation/Tools/Metasploit Framework/Using module.md",
-    "Pre-Exploitation/Tools/Metasploit Framework/Meterpreter.md",
-    "Pre-Exploitation/Tools/Metasploit Framework/Metasploit Framework.md",
-    "Pre-Exploitation/Tools/Metasploit Framework/Databases.md",
-    "Pre-Exploitation/Pre-Exploitation.md"
+    "Lateral Movement/Lateral Movement.md"
   ]
 }
